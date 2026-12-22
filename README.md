@@ -31,18 +31,33 @@ The project focuses on identifying publicly observable web assets and understand
 
 ## Project Tasks
 
-1. Scope Review and Passive Subdomain Enumeration
-2. Resolve and Probe Live Hosts
-3. URL Discovery from Archives
-4. Crawling and JavaScript Review
-5. Recon Report and Attack Surface Map
+## Project Tasks
 
-## Ethical Disclaimer
+### Task 1 – Scope Review and Passive Subdomain Enumeration
+- Reviewed target scope and limitations.
+- Performed passive subdomain enumeration using Subfinder v2.17.0.
+- Collected 150 unique hostname entries.
+- Normalized and validated the results.
+- Documented methodology and findings.
 
-All activities are limited to explicitly authorized targets and published program scope. No exploitation, brute-force attempts, credential testing, or unauthorized access is performed.
+Status: Completed.
 
-Sensitive findings are not published.
+### Task 2 – DNS Resolution and Host Discovery
+- Installed and verified dnsx v1.3.1.
+- Prepared 150 Subfinder hostname entries.
+- Analyzed 1,238 existing Certificate Transparency records.
+- Extracted 117 hostname candidates using Python.
+- Documented DNS methodology and analysis findings.
 
-## Status
+Status: Passive analysis completed; DNS resolution and live-host verification not performed.
 
-Project in progress.
+### Task 3 – Archived URL Discovery
+Status: Pending.
+
+### Task 4 – Crawling and JavaScript Review
+Status: Pending authorization and scope review.
+
+### Task 5 – Attack Surface Map and Final Report
+Status: Pending.
+
+

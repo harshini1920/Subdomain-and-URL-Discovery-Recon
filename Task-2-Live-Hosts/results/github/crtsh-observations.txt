@@ -1,0 +1,30 @@
+# CRT.SH PASSIVE DATA OBSERVATIONS
+
+Target Domain: github.com
+Data Source: Certificate Transparency records from crt.sh
+Original File: Task-1-Passive-Recon/results/crtsh-subdomains.json
+
+Analysis Results:
+- Total certificate records: 1238
+- Records containing wildcard names: 246
+- Distinct name_value strings: 118
+- Extracted hostname candidates: 117
+
+Processing:
+1. Read certificate records from the existing JSON file.
+2. Extracted name_value fields.
+3. Split multiple names into individual lines.
+4. Converted names to lowercase.
+5. Removed trailing dots.
+6. Removed wildcard prefixes.
+7. Retained names ending in github.com.
+8. Removed duplicate hostname candidates.
+
+Output:
+crtsh-hostname-candidates.txt
+
+Limitations:
+- Certificate records do not confirm current DNS resolution.
+- Certificate records do not confirm that web services are accessible.
+- Wildcard certificate names represent patterns, not necessarily individual hosts.
+- No active scanning or exploitation was performed.

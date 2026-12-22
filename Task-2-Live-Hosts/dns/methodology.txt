@@ -1,0 +1,24 @@
+TASK 2 – DNS RESOLUTION
+
+Target Domain: github.com
+Input File: results/github/subdomains.txt
+Tool: dnsx
+Version: 1.3.1
+Operating System: Kali Linux
+
+Objective:
+To examine DNS resolution for the 150 hostnames collected during Task 1.
+
+Methodology:
+1. Use the verified Task 1 hostname list as input.
+2. Query DNS records using dnsx.
+3. Separate hostnames that return DNS responses from those that do not.
+4. Record the results for analysis.
+
+Limitations:
+- DNS resolution does not confirm that a web server is accessible.
+- A hostname without a response is not necessarily permanently inactive.
+- No vulnerability scanning or exploitation is included.
+- Publicly discovered hostnames are not automatically authorized testing targets.
+
+Status: Input prepared; DNS resolution not yet performed.
