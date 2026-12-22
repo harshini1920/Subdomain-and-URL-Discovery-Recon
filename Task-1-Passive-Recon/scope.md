@@ -1,48 +1,55 @@
 # Task 1 – Scope Review and Passive Subdomain Enumeration
 
 ## 1. Objective
-Review the authorized bug bounty scope and collect publicly available subdomain information using passive reconnaissance.
+To perform academic passive reconnaissance and identify publicly available subdomain information using Certificate Transparency data and Subfinder.
 
-## 2. Target
-- Root domain: github.com
-- Wildcard scope: *.github.com
-- Program: GitHub Security Bug Bounty
+## 2. Target Selection
+- Target domain: github.com
+- Domain selected for: UNLOX Minor Project
+- Target selection basis: Publicly available domain
+- Tool: Subfinder v2.17.0
 
-## 3. Exclusions
-The following are excluded according to the program scope:
-- blog.github.com
-- community.github.com
-- email.enterprise.github.com
-- email.finance.github.com
-- email.staging.finance.github.com
-- email.support.github.com
-- email.verify.github.com
-- google7650dcf6146f04d8.github.com
-- k1._domainkey.github.com
-- k1._domainkey.mcmail.github.com
-- mcmail.github.com
-- resources.github.com and its subdomains
-- sgmail.github.com and its subdomains
-- shop.github.com
-- smtp.github.com and its subdomains
-- livesend.github.com
+Note: This is an academic reconnaissance exercise, not a claim of participation in GitHub's Bug Bounty Program.
 
-Third-party-operated services are also excluded from testing.
+## 3. Methodology
+The following passive reconnaissance activities were performed:
 
-## 4. Permitted Methodology
-- Certificate Transparency lookup using crt.sh.
+- Certificate Transparency source lookup.
 - Passive subdomain enumeration using Subfinder.
-- Deduplication and scope filtering.
-- No exploitation, brute-force, or vulnerability testing.
+- Collection from crt.sh, Common Crawl, RapidDNS and Wayback Archive.
+- Normalization of discovered hostnames.
+- Deduplication of results.
+- Domain-boundary validation.
 
-## 5. Rules of Engagement
-Automated tools must not generate excessive traffic. Only assets explicitly listed in the current program scope will be considered. Sensitive information will not be accessed or published.
+## 4. Tools Used
+- Kali Linux
+- Subfinder v2.17.0
+- crt.sh
+- Linux command-line utilities
 
-## 6. Policy Reference
-https://bounty.github.com/scope.html
+## 5. Testing Limitations
+- No exploitation was performed.
+- No vulnerability testing was performed.
+- No brute-force enumeration was performed.
+- No active scanning or crawling is assumed to be authorized.
+- Third-party-operated services are not considered authorized targets.
+- Publicly discovered hostnames are not automatically treated as approved testing targets.
+
+## 6. Policy References
+GitHub Bug Bounty Scope:
+https://bounty.github.com/scope
+
+GitHub Bug Bounty Rules:
 https://bounty.github.com/rules
 
-Policy reviewed: 22 December 2026.
+GitHub Acceptable Use Policies:
+https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies
 
-## 7. Observation
-The program permits reconnaissance within its listed scope, subject to exclusions and traffic restrictions. This project limits its collection to the github.com domain family.
+Policy references reviewed: 22 December 2026.
+
+## 7. Initial Observation
+Subfinder discovered 150 hostname entries associated with github.com using four passive sources.
+
+After normalization, deduplication and domain-boundary validation, 150 unique entries remained.
+
+These results represent passive discovery findings. They do not establish that the discovered hosts are live, owned by GitHub, or authorized for further testing.

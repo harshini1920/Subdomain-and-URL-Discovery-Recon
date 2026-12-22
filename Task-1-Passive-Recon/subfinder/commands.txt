@@ -1,0 +1,22 @@
+# SUBFINDER COMMANDS
+
+1. Check Subfinder version:
+subfinder -version
+
+2. List available sources:
+subfinder -ls
+
+3. Perform passive subdomain enumeration:
+subfinder -d github.com -silent -sources crtsh,commoncrawl,rapiddns,waybackarchive -o Task-1-Passive-Recon/results/github/subdomains.txt
+
+4. Count discovered entries:
+wc -l Task-1-Passive-Recon/results/github/subdomains.txt
+
+5. Display the first 20 results:
+head -20 Task-1-Passive-Recon/results/github/subdomains.txt
+
+6. Normalize, filter and deduplicate results:
+tr '[:upper:]' '[:lower:]' < Task-1-Passive-Recon/results/github/subdomains.txt | sed 's/\.$//' | grep -E '(^|[.])github[.]com$' | sort -u > Task-1-Passive-Recon/results/github/subdomains-unique.txt
+
+7. Count unique results:
+wc -l Task-1-Passive-Recon/results/github/subdomains-unique.txt

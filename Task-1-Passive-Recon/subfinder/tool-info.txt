@@ -1,0 +1,24 @@
+# TOOL INFORMATION
+
+Tool Name: Subfinder  
+Developer: ProjectDiscovery  
+Version: 2.17.0  
+Operating System: Kali Linux  
+Purpose: Passive Subdomain Enumeration
+
+Target Domain: github.com
+
+Configured Sources:
+- crtsh
+- commoncrawl
+- rapiddns
+- waybackarchive
+
+Initial Results: 150
+Unique Results: 150
+
+Enumeration Type: Passive
+
+Note:
+The results represent publicly discoverable hostname entries.
+They do not confirm that the hosts are live or authorized for further testing.
