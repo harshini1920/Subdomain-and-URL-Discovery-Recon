@@ -1,0 +1,16 @@
+blog.github.com
+community.github.com
+email.enterprise.github.com
+email.finance.github.com
+email.staging.finance.github.com
+email.support.github.com
+email.verify.github.com
+google7650dcf6146f04d8.github.com
+k1._domainkey.github.com
+k1._domainkey.mcmail.github.com
+mcmail.github.com
+resources.github.com
+sgmail.github.com
+shop.github.com
+smtp.github.com
+livesend.github.com

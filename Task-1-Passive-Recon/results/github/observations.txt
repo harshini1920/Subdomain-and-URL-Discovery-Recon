@@ -1,0 +1,14 @@
+Task 1: Passive Subdomain Enumeration
+
+Target Domain: github.com
+Tool Used: Subfinder v2.17.0
+Enumeration Type: Passive
+Sources Used: crtsh, commoncrawl, rapiddns, waybackarchive
+
+Initial Discovered Entries: 150
+
+The discovered subdomains were collected from passive sources.
+The results were normalized, filtered to the target domain,
+and stored in a separate unique results file.
+
+
