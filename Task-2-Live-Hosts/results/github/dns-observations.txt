@@ -1,0 +1,45 @@
+# TASK 2 – DNS RESOLUTION OBSERVATIONS
+
+Target Domain: github.com
+Tool: dnsx v1.3.1
+Operating System: Kali Linux
+DNS Record Type: A (IPv4)
+
+## Input Dataset
+Source: Task 1 unique Subfinder results
+Total Input Hostnames: 150
+
+## DNS Resolution Results
+
+- Hostnames with A-record responses: 92
+- Hostnames without A-record responses: 58
+- Total input hostnames: 150
+
+## Resolution Rate
+
+Resolution Rate = (92 / 150) × 100
+
+Resolution Rate: 61.33%
+
+## Methodology
+
+1. Loaded the 150 unique hostnames from Task 1.
+2. Used dnsx to query A records.
+3. Saved successful A-record responses in dns-resolved.txt.
+4. Compared the input list with resolved results.
+5. Saved remaining entries in dns-unresolved.txt.
+6. Verified that the resolved and unresolved lists had no overlap.
+
+## Observations
+
+- 92 hostnames returned A-record responses during the query.
+- 58 hostnames did not return A-record responses.
+- The resolved and unresolved lists contained no overlapping entries.
+
+## Limitations
+
+- DNS resolution does not confirm HTTP or HTTPS accessibility.
+- No A-record response does not prove that a hostname is nonexistent.
+- Other DNS record types were not tested.
+- Results represent observations from the time of the query.
+- No vulnerability scanning or exploitation was performed.
