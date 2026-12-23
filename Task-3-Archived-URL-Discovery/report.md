@@ -8,7 +8,7 @@ To identify previously archived URLs associated with the target domain github.co
 - Data Source: Common Crawl
 - Index Used: CC-MAIN-2026-51
 - Operating System: Kali Linux
-- Collection Method: Common Crawl CDX Index API
+- Collected Method: Common Crawl Index API
 
 ## 3. Tools Used
 - curl
