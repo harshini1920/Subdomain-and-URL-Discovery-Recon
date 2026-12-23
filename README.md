@@ -4,60 +4,80 @@
 
 This project explores the reconnaissance phase of cybersecurity through authorized and ethical security research.
 
-The project focuses on identifying publicly observable web assets and understanding an application's attack surface without exploiting or attempting to compromise any systems.
+The project focuses on passive subdomain enumeration, DNS resolution, historical URL discovery, JavaScript analysis methodology and attack surface mapping.
+
+**Target Domain:** github.com
 
 ## Objectives
 
 - Understand reconnaissance scope and authorization.
 - Perform passive subdomain enumeration.
-- Identify live web hosts and their technologies.
-- Discover historical URLs through web archives.
-- Explore web applications through controlled crawling.
-- Review JavaScript files for publicly referenced endpoints.
-- Prepare an attack surface map and prioritized testing leads.
+- Examine DNS A-record responses.
+- Discover historical URLs using Common Crawl.
+- Demonstrate JavaScript analysis tools.
+- Prepare an evidence-based attack surface map.
 
 ## Tools and Technologies
 
 - Kali Linux
+- Subfinder v2.17.0
+- dnsx v1.3.1
+- Common Crawl Index
+- Python 3
+- jsluice
+- gf
+- curl
 - Git and GitHub
-- crt.sh
-- Subfinder
-- dnsx
-- httpx
-- GoWitness
-- gau
-- uro
-- Katana
 
 ## Project Tasks
 
-## Project Tasks
-
-### Task 1 – Scope Review and Passive Subdomain Enumeration
-- Reviewed target scope and limitations.
-- Performed passive subdomain enumeration using Subfinder v2.17.0.
-- Collected 150 unique hostname entries.
-- Normalized and validated the results.
-- Documented methodology and findings.
+### Task 1 – Passive Subdomain Enumeration
+- Identified 150 unique hostname entries.
+- Used Subfinder with multiple passive sources.
+- Documented methodology and observations.
 
 Status: Completed.
 
-### Task 2 – DNS Resolution and Host Discovery
-- Installed and verified dnsx v1.3.1.
-- Prepared 150 Subfinder hostname entries.
-- Analyzed 1,238 existing Certificate Transparency records.
-- Extracted 117 hostname candidates using Python.
-- Documented DNS methodology and analysis findings.
+### Task 2 – DNS Resolution
+- Examined 150 hostnames using dnsx.
+- Obtained 92 A-record responses.
+- Recorded 58 entries without A-record responses.
+- Documented DNS results and limitations.
 
-Status: Passive analysis completed; DNS resolution and live-host verification not performed.
+Status: Completed.
 
 ### Task 3 – Archived URL Discovery
-Status: Pending.
+- Used Common Crawl index CC-MAIN-2026-51.
+- Collected 43 archive records.
+- Extracted 9 unique URLs.
+- Documented historical archive findings.
 
-### Task 4 – Crawling and JavaScript Review
-Status: Pending authorization and scope review.
+Status: Completed.
 
-### Task 5 – Attack Surface Map and Final Report
-Status: Pending.
+### Task 4 – JavaScript Analysis
+- Inspected archived URL metadata.
+- No direct JavaScript files were obtained from the target dataset.
+- Tested jsluice and gf using a local educational JavaScript sample.
+- Documented limitations.
 
+Status: Completed with documented data limitations.
 
+### Task 5 – Attack Surface Mapping
+- Consolidated findings from Tasks 1–4.
+- Created a written attack surface map.
+- Created a Mermaid attack surface diagram.
+- Documented observations and limitations.
+
+Status: Completed.
+
+## Ethical Considerations
+
+This project was conducted for educational purposes.
+DNS resolution was performed with instructor approval.
+No exploitation, vulnerability scanning or unauthorized active testing was performed.
+
+## Conclusion
+
+The project demonstrates a reconnaissance workflow using passive data collection, DNS resolution, historical archive analysis and attack surface mapping.
+
+All findings are limited to the datasets and methods documented in the individual tasks.
