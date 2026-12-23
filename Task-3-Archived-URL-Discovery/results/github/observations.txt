@@ -1,0 +1,34 @@
+TASK 3 – ARCHIVED URL DISCOVERY OBSERVATIONS
+
+Target Domain: github.com
+Data Source: Common Crawl
+Index: CC-MAIN-2026-51
+Operating System: Kali Linux
+Collection Method: Common Crawl CDX Index API
+
+RESULTS:
+- Total valid archive records: 43
+- Unique archived URLs: 9
+- Duplicate archive records: 34
+
+METHODOLOGY:
+1. Retrieved the latest available Common Crawl index information.
+2. Selected index CC-MAIN-2026-51.
+3. Queried the Common Crawl CDX API for github.com.
+4. Filtered records with archived HTTP status 200.
+5. Saved the raw JSON Lines response.
+6. Extracted URL fields using Python.
+7. Removed duplicate URL strings and saved the unique URLs.
+
+OBSERVATIONS:
+- Multiple archive records referred to the same URL.
+- The results included GitHub repository and profile URLs.
+- The raw records contained historical capture information.
+- Nine distinct URL strings remained after deduplication.
+
+LIMITATIONS:
+- Results represent records returned by the selected Common Crawl index.
+- The dataset is limited by the query's 1000-record limit.
+- Archived HTTP status 200 does not establish current availability.
+- Archive records do not establish authorization to test the URLs.
+- No live crawling, vulnerability scanning or exploitation was performed.
