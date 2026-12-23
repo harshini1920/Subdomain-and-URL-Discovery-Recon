@@ -1,0 +1,4 @@
+{"url":"https://example.com/api","queryParams":[],"bodyParams":[],"method":"","type":"stringLiteral","source":"\"https://example.com/api\"","filename":"Task-4-JavaScript-Analysis/results/github/sample-analysis.js"}
+{"url":"/users/","queryParams":[],"bodyParams":[],"method":"","type":"stringLiteral","source":"\"/users/\"","filename":"Task-4-JavaScript-Analysis/results/github/sample-analysis.js"}
+{"url":"/api/login","queryParams":[],"bodyParams":[],"method":"","type":"stringLiteral","source":"\"/api/login\"","filename":"Task-4-JavaScript-Analysis/results/github/sample-analysis.js"}
+{"url":"/dashboard","queryParams":[],"bodyParams":[],"method":"","type":"stringLiteral","source":"\"/dashboard\"","filename":"Task-4-JavaScript-Analysis/results/github/sample-analysis.js"}

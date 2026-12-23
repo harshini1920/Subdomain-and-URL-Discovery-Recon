@@ -1,0 +1,34 @@
+Task 4 – JavaScript Analysis
+Target: github.com
+
+1. The Common Crawl index query for JavaScript URLs returned a 504
+   Gateway Timeout response. No usable JavaScript URL results were obtained.
+
+2. The 43 records collected in Task 3 were inspected by URL, MIME type,
+   and timestamp.
+
+3. MIME type summary:
+   - text/html: 42 records
+   - application/json: 1 record
+
+4. The 42 HTML records refer to https://github.com/ at different
+   capture dates. The remaining record refers to the
+   .well-known/apple-app-site-association resource.
+
+5. No direct JavaScript-file URL was identified in the collected
+   archived URL list.
+
+6. jsluice was tested using a locally created educational JavaScript
+   sample. It extracted example URL and endpoint strings. These results
+   are tool-validation output only and are not findings from GitHub.
+
+7. Limitation:
+   The collected Common Crawl index metadata does not contain the
+   archived HTML or JavaScript response bodies. Therefore, this analysis
+   does not establish whether the archived HTML pages referenced
+   JavaScript files or what those scripts contained.
+
+Conclusion:
+   JavaScript analysis tooling was validated using a local sample.
+   No GitHub JavaScript source files were obtained for analysis in
+   this task. No live crawling or active testing was performed.
