@@ -51,10 +51,14 @@ following search terms: api, endpoint, login and dashboard.
 The pattern was executed against the jsluice output generated from
 the local educational JavaScript sample.
 
-Result: No matching lines were returned.
+Result: 3 matching lines were identified:
+- https://example.com/api
+- /api/login
+- /dashboard
 
-This is a tool-validation result only and does not represent
+These are results from the local educational sample and are not
 findings from github.com.
+
 ## 6. Limitations
 - The collected Common Crawl index records contain metadata, not archived
   HTML or JavaScript response bodies.
