@@ -8,12 +8,12 @@ To identify previously archived URLs associated with the target domain github.co
 - Data Source: Common Crawl
 - Index Used: CC-MAIN-2026-51
 - Operating System: Kali Linux
-- Collected Method: Common Crawl Index API
+- Collection Method: Common Crawl Index API
 
 ## 3. Tools Used
 - curl
 - Python 3.13.9
-- Common Crawl CDX Index API
+- Common Crawl Index API
 
 ## 4. Methodology
 1. Retrieved the available Common Crawl index information.
@@ -49,4 +49,4 @@ The results included GitHub homepage, profile and repository-related URLs.
 - Discovery of a URL does not imply authorization to test it.
 
 ## 8. Conclusion
-Archived URL discovery was performed using the Common Crawl CDX Index API. A total of 43 valid archive records were collected, resulting in 9 unique URL strings after deduplication. The results provide historical URL information for further passive reconnaissance.
+Archived URL discovery was performed using the Common Crawl Index API. A total of 43 valid archive records were collected, resulting in 9 unique URL strings after deduplication. The results provide historical URL information for further passive reconnaissance.
